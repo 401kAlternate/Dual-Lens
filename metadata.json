@@ -1,0 +1,6 @@
+{
+  "name": "DualCam",
+  "description": "Dual front and back camera recorder with live transitions, real-time filters, and multi-layout compositing.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
